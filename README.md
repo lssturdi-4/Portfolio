@@ -7,6 +7,6 @@
 - JAT (Job Application Tracker). Java program with a GUI built using JavaFX and Scenebuilder
 
 ### Contact Information
-- Resume: https://github.com/lssturdi-4/Portfolio/blob/main/Resume
+- Resume: [https://github.com/lssturdi-4/Portfolio/blob/main/Resume](https://github.com/lssturdi-4/Portfolio/blob/main/Resume_Leroy_Sturdivent_IV_Software_Engineer_2026-Dec.pdf)
 - Email: sturdiventleroy@gmail.com
 - LinkedIn: https://www.linkedin.com/in/leroy-sturdivent-186144360
